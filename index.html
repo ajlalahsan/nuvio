@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuvio Marketing Agency</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+section {
+  padding: 90px 10%;
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* HERO */
+header {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+header h1 {
+  font-size: 3.2rem;
+}
+
+header p {
+  margin-top: 15px;
+  color: #cfcfcf;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 34px;
+  border: 1px solid #fff;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 14px;
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-18px);}
+  100% {transform: translateY(0);}
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  border: 1px solid #1f1f1f;
+  padding: 30px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #fff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 50px;
+}
+
+/* TESTIMONIALS */
+.testimonial {
+  background: #111;
+  border: 1px solid #222;
+}
+
+.testimonial p {
+  color: #d0d0d0;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.testimonial h4 {
+  font-weight: 600;
+}
+
+.testimonial span {
+  display: block;
+  font-size: 0.9rem;
+  color: #999;
+}
+
+/* CONTACT */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+textarea {
+  resize: none;
+  height: 130px;
+}
+
+/* FLOATING BUTTONS */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px 18px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.instagram {
+  position: fixed;
+  bottom: 20px;
+  right: 80px;
+  background: #000;
+  border: 1px solid #fff;
+  padding: 15px 18px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+  border-top: 1px solid #222;
+  padding: 30px;
+  text-align: center;
+  color: #aaa;
+}
+
+@media(max-width:900px){
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+  <div class="reveal">
+    <h1>Nuvio Marketing Agency</h1>
+    <p>Marketing reimagined for brands that demand real growth.</p>
+    <a href="#contact" class="btn">Work With Us</a>
+  </div>
+
+  <img class="hero-img reveal" src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Nuvio agency">
+</header>
+
+<!-- SERVICES -->
+<section>
+  <h2 class="section-title reveal">Our Services</h2>
+  <div class="grid">
+    <div class="card reveal">Social Media Management</div>
+    <div class="card reveal">Web Design & Development</div>
+    <div class="card reveal">SEO Optimization</div>
+    <div class="card reveal">Paid Advertising</div>
+    <div class="card reveal">AI Automation</div>
+    <div class="card reveal">Brand Identity</div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <h2 class="section-title reveal">Why Nuvio</h2>
+  <div class="grid">
+    <div class="card reveal">Results-focused growth strategies</div>
+    <div class="card reveal">Modern AI & automation systems</div>
+    <div class="card reveal">Custom-built solutions for every brand</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <h2 class="section-title reveal">Trusted by Growing Brands</h2>
+  <div class="grid">
+
+    <div class="card testimonial reveal">
+      <p>"Nuvio helped us build a strong digital presence from scratch. The growth we saw in just one month was unreal."</p>
+      <h4>Ahmed Al-Harbi</h4>
+      <span>Founder, E-Commerce Brand</span>
+    </div>
+
+    <div class="card testimonial reveal">
+      <p>"Professional, fast, and results-driven. Nuvio actually cares about performance, not just aesthetics."</p>
+      <h4>Sarah Mitchell</h4>
+      <span>CEO, Startup Company</span>
+    </div>
+
+    <div class="card testimonial reveal">
+      <p>"Our leads increased and our website finally converts. Choosing Nuvio was the right move."</p>
+      <h4>Daniel Brooks</h4>
+      <span>Owner, Local Service Business</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title reveal">Contact Nuvio</h2>
+  <form class="reveal" action="mailto:reachnuvio@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Tell us about your project"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Nuvio Marketing Agency. All rights reserved.
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a class="whatsapp" href="https://wa.me/966573575568" target="_blank">💬</a>
+<a class="instagram" href="https://www.instagram.com/agency.nuvio?igsh=bmxqcTdpZWR0OWkx" target="_blank">📷</a>
+
+<!-- SCROLL SCRIPT -->
+<script>
+window.addEventListener("scroll", () => {
+  document.querySelectorAll(".reveal").forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight;
+    if (top < windowHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
